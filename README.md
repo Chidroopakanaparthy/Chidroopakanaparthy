@@ -50,17 +50,6 @@ Focus areas: VLM evaluation & explainability · adversarial robustness · fairne
 
 ---
 
-## Selected Projects
-
-- VLM Fairness Audit — hallucination disparity across VLM explanations of FV decisions (RFW, DemogPairs) — in progress, NeurIPS 2026 workshop target
-- Adversarial Robustness on Face Verification — PGN/DHF transfer attacks, ArcFace/AdaFace, IR152 — 2nd/8, DRDO internal leaderboard
-- Anomalous Kinematic Detection & Safety Pipeline — Random Forest on IMU telemetry
-- Lead-Flow AI — multi-agent lead qualification system (LangGraph, Gemini)
-- Customer Churn Prediction — XGBoost + SHAP for interpretable churn modeling
-- Open-source contributions: SymPy, KubeEdge Ianvs
-
----
-
 ## Contribution City
 
 <div align="center">
