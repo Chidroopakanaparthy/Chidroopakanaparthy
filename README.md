@@ -12,21 +12,12 @@
 
 I'm a Computer Science undergrad working on the intersection of fairness, and adversarial robustness and model forensics. 
 
-I care about the gap between what models do and what they say they're doing — and I think that gap is where a lot of real-world AI harm hides. That's the thread connecting my current research: not "is the model accurate," but "is the model's explanation of itself honest, calibrated, and fair across groups."
+I care about the gap between what models do and what they say they're doing, and I think that gap is where a lot of real-world AI harm hides. That's the thread connecting my current research: not "is the model accurate," but "is the model's explanation of itself honest, calibrated, and fair across groups."
 
 Longer-term, I'm building toward research or engineering work in AI safety and mechanistic interpretability.
 
 ---
 
-## Current Research
-
-VLM Hallucination Fairness Audit (NeurIPS 2026 Workshop, in progress)
-An explainability-layer fairness audit — asking whether VLMs (Qwen2.5-VL-7B-Instruct, InternVL3-8B) hallucinate differently across demographic groups when explaining decisions from separate face-verification models (ArcFace, AdaFace R50). Metrics: Hallucination Rate (primary), Calibration Disparity, Refusal/Hedging Rate, validated via Cohen's kappa across annotators. Built on RFW and DemogPairs, with resolution confounds controlled via regression covariates.
-
-Adversarial Transfer Attacks on Face Verification (DRDO SAG)
-Implemented and benchmarked PGN (Ge et al., NeurIPS 2023) and DHF (BMVC 2023) transfer attacks across face verification pipelines — finished 2nd of 8 on the internal leaderboard, with a notable impersonation/dodging performance split as a headline finding.
-
----
 
 ## Tech Stack
 
